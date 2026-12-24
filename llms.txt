@@ -27,6 +27,7 @@
 - [How to get your first job in New Zealand](https://findlayandco.co.nz/how-to-get-your-first-job-nz): step-by-step guide to finding and landing a first job
 - [Building a complete workplace training programme for a nationwide logistics business](https://findlayandco.co.nz/nationwide-logistics-training-programme.html): case study on replacing piecemeal courses with one structured programme
 - [A dairy biosecurity plan, built online and kept with the farm gate](https://findlayandco.co.nz/dairy-biosecurity-plan-farm-sitekey): the dairy biosecurity plan course and Farm SiteKey, $150 plus GST for the course or included with Farm SiteKey at $30 a month
+- [Why we built a forklift simulator, and why it is free](https://findlayandco.co.nz/why-we-built-a-forklift-simulator-nz): why the people hurt around forklifts are the ones on foot, three WorkSafe cases, and the free browser simulator built for the Forklift Awareness course
 - [Why we built a biosecurity game](https://findlayandco.co.nz/why-we-built-a-biosecurity-game-nz): an interactive biosecurity game that is free, needs no sign in and takes about eight minutes
 
 ## The businesses Findlay & Co delivers through
