@@ -12,13 +12,13 @@
 
 - [How should a New Zealand school sign in visitors and contractors?](https://findlayandco.co.nz/how-should-nz-schools-sign-in-visitors-and-contractors): a school board's duties to visitors and contractors under the Health and Safety at Work Act 2015, Police vetting and school access plans for contractors, evacuation roll calls and Privacy Act retention, how sign in systems count a site, and SiteKey for schools and tertiary campuses from $30 a month plus GST for a site
 - [Corporate LMS platforms, built and hosted in New Zealand](https://findlayandco.co.nz/corporate-lms-platform-nz): Findlay & Co builds and hosts branded LMS platforms for New Zealand corporates and PTEs to their own requirements, moves existing courses across with learner records and builds new interactive courses; 500 New Zealand dollars to set up and 160 New Zealand dollars a month plus GST, covering full hosting and all system emails
-- [How to choose workplace training solutions in NZ](https://findlayandco.co.nz/how-to-choose-workplace-training-solutions-nz): buyer's guide to choosing workplace training in New Zealand, what the law actually requires and what to look for
-- [Strategic workforce planning for New Zealand business](https://findlayandco.co.nz/strategic-workforce-planning-new-zealand): lining up skills, training, health and safety and compliance with growth
+- [How to choose workplace training solutions in NZ](https://findlayandco.co.nz/how-to-choose-workplace-training-solutions-nz): buyer's guide to choosing workplace training in New Zealand, and what suitable and adequate means under the Act
+- [Strategic workforce planning for New Zealand business](https://findlayandco.co.nz/strategic-workforce-planning-new-zealand): a five step process for lining up skills, training, health and safety and compliance with growth
 - [New Zealand's health and safety law reform](https://findlayandco.co.nz/health-and-safety-law-reform-2027): what the Health and Safety at Work Amendment Bill changes and what it means for training
 - [The health and safety reform and knowing who is on your site](https://findlayandco.co.nz/site-access-records-health-and-safety-reform): the reform refocuses the law on critical risks, but the duty to know and record who is on site remains
-- [How to do a manual handling risk assessment in NZ](https://findlayandco.co.nz/how-to-do-a-manual-handling-risk-assessment-nz): the legal duty, how to screen tasks and how to record the assessment
+- [How to do a manual handling risk assessment in NZ](https://findlayandco.co.nz/how-to-do-a-manual-handling-risk-assessment-nz): the legal duty, how to screen each task against the five WorkSafe tools, and how to record the assessment
 - [Incoterms 2020 explained for New Zealand](https://findlayandco.co.nz/incoterms-2020-explained-nz.html): all 11 Incoterms 2020 rules, what they govern and how risk and cost transfer
-- [Common Incoterms mistakes that cost New Zealand businesses money](https://findlayandco.co.nz/common-incoterms-mistakes-nz-businesses.html): eight costly Incoterms errors, from EXW export clearance traps to DDP GST problems
+- [Common Incoterms mistakes that cost New Zealand businesses money](https://findlayandco.co.nz/common-incoterms-mistakes-nz-businesses.html): eight costly Incoterms errors, including the EXW export clearance trap and the DDP GST credit, with the fix for each
 - [Incoterms 2020 rules quick reference](https://findlayandco.co.nz/incoterms-2020-rules-quick-reference.html): a side by side quick reference to all 11 Incoterms 2020 rules for New Zealand importers and exporters
 - [FOB vs CIF for New Zealand sea freight](https://findlayandco.co.nz/fob-vs-cif-nz-sea-freight.html): where risk passes, who pays freight and insurance, and why FCA and CIP suit containers better under Incoterms 2020
 - [How Incoterms affect customs, GST and insurance in New Zealand](https://findlayandco.co.nz/incoterms-customs-gst-insurance-nz.html): who clears NZ Customs, who pays duty and GST, who keeps the GST credit and which Incoterms require cargo insurance
@@ -26,8 +26,8 @@
 - [How to write a CV with no experience](https://findlayandco.co.nz/how-to-write-a-cv-with-no-experience-nz): a New Zealand guide to writing a first CV with no work history
 - [How to get your first job in New Zealand](https://findlayandco.co.nz/how-to-get-your-first-job-nz): step-by-step guide to finding and landing a first job
 - [Building a complete workplace training programme for a nationwide logistics business](https://findlayandco.co.nz/nationwide-logistics-training-programme.html): case study on replacing piecemeal courses with one structured programme
-- [A dairy biosecurity plan, built online and kept with the farm gate](https://findlayandco.co.nz/dairy-biosecurity-plan-farm-sitekey): the dairy biosecurity plan course and Farm SiteKey, what they do and the two ways to get the plan
-- [Why we built a biosecurity game](https://findlayandco.co.nz/why-we-built-a-biosecurity-game-nz): why compliance training is endured rather than remembered, and what an interactive alternative looks like
+- [A dairy biosecurity plan, built online and kept with the farm gate](https://findlayandco.co.nz/dairy-biosecurity-plan-farm-sitekey): the dairy biosecurity plan course and Farm SiteKey, $150 plus GST for the course or included with Farm SiteKey at $30 a month
+- [Why we built a biosecurity game](https://findlayandco.co.nz/why-we-built-a-biosecurity-game-nz): an interactive biosecurity game that is free, needs no sign in and takes about eight minutes
 
 ## The businesses Findlay & Co delivers through
 
